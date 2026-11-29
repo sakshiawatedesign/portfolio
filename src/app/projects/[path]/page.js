@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import projectsData from '../projects_data';
 import themeColors from '../../../lib/theme-colors';
 import { FaArrowLeft } from 'react-icons/fa6';
+import { ArrowUpRight } from 'lucide-react';
 
 export default function ProjectDetail({ params }) {
   const { path } = React.use(params);
@@ -100,25 +101,18 @@ export default function ProjectDetail({ params }) {
           {project.actionButtons && project.actionButtons.length > 0 && (
             <div className="border-t border-gray-100 pt-6 flex flex-wrap gap-4">
               {project.actionButtons.map((button, idx) => {
-                const isDisabled = !button.link || button.title?.toLowerCase().includes("internal");
+                if (!button.link) return null;
                 return (
-                  <button
+                  <a
                     key={idx}
-                    disabled={isDisabled}
-                    onClick={() => !isDisabled && window.open(button.link, '_blank')}
-                    className={`flex items-center gap-2.5 px-6 py-3 font-bold rounded-xl text-sm transition-all ${
-                      isDisabled
-                        ? "bg-gray-100 text-gray-400 border border-gray-200 cursor-not-allowed shadow-none"
-                        : "bg-[#2c7a7b] text-white hover:bg-[#236364] shadow-md hover:shadow-lg"
-                    }`}
+                    href={button.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2 px-6 py-3 font-bold rounded-xl text-sm transition-all duration-200 bg-[#2c7a7b] text-white hover:bg-[#236364] shadow-md hover:shadow-lg"
                   >
-                    <img
-                      src={button.icon}
-                      alt=""
-                      className={`w-5 h-5 object-contain ${isDisabled ? "opacity-50 grayscale" : "brightness-0 invert"}`}
-                    />
                     <span>{button.title}</span>
-                  </button>
+                    <ArrowUpRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
                 );
               })}
             </div>
