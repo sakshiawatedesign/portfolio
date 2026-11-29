@@ -19,10 +19,10 @@ const ProjectCard = ({
 }) => {
   const [isHovering, setIsHovering] = useState(false);
 
-  const hasLink = actionButtons.some((b) => Boolean(b.link));
+  const hasLink = actionButtons.some((b) => Boolean(b.link) && !b.disabled);
 
   const handleCardClick = () => {
-    const primaryLink = actionButtons.find((b) => b.link)?.link;
+    const primaryLink = actionButtons.find((b) => b.link && !b.disabled)?.link;
     if (!primaryLink || typeof window === "undefined") {
       return;
     }
@@ -140,7 +140,23 @@ const ProjectCard = ({
           {actionButtons && actionButtons.length > 0 && (
             <div className="flex items-center gap-2 pt-4 mt-3 border-t border-gray-100">
               {actionButtons.map((button, idx) => {
-                if (!button.link) return null;
+                const isDisabled = Boolean(button.disabled) || !button.link;
+                if (isDisabled) {
+                  return (
+                    <button
+                      key={idx}
+                      type="button"
+                      disabled
+                      aria-disabled="true"
+                      onClick={(e) => e.stopPropagation()}
+                      title="Case study unavailable"
+                      className="flex-1 py-2.5 px-4 border border-gray-200 rounded-xl flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold bg-gray-100 text-gray-400 cursor-not-allowed opacity-70 select-none"
+                    >
+                      <span>{button.title}</span>
+                      <ArrowUpRight className="w-4 h-4 opacity-60" />
+                    </button>
+                  );
+                }
                 return (
                   <a
                     key={idx}

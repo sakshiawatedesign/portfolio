@@ -1,13 +1,13 @@
 const projectsData = [
   {
     title: "Yatharth Geeta",
-    subtitle: "Multimedia Audio Book & E-Book Platform",
+    subtitle: "Digital Multimedia Audio Book & E-Book Platform",
     tag: "50K+ Downloads",
     path: "yatharth-geeta",
     description: [
       "Designed the Yatharth Geeta multimedia platform for seamless audio, video, and e-book consumption, including background and offline playback.",
       "Created user flows, wireframes, high-fidelity UI, responsive layouts, and interactive prototypes for mobile and tablet experiences.",
-      "Designed content discovery, sharing, notifications, and intuitive navigation with a consistent design system.",
+      // "Designed content discovery, sharing, notifications, and intuitive navigation with a consistent design system.",
     ],
     techStack: "UI/UX Design, Figma, Design System, Wireframing, Prototyping, Mobile & Tablet UX",
     imageUrl: "/banners/yatharth_geeta.png",
@@ -29,7 +29,7 @@ const projectsData = [
       // "Created user flows, wireframes, UI designs, prototypes, and design systems while delivering features such as profile discovery, premium subscriptions, privacy controls, and video calling.",
       "Designed intuitive mobile experiences for an LGBTQ+ social networking platform, enhancing onboarding, usability and engagement.",
       "Collaborated with clients to deliver UX recommendations and user-centric design solutions.",
-      "Created user flows, wireframes, UI designs, prototypes and design systems for profile discovery, premium subscriptions, privacy controls and video calling."
+      // "Created user flows, wireframes, UI designs, prototypes and design systems for profile discovery, premium subscriptions, privacy controls and video calling."
 
     ],
     techStack: "UI/UX Design, User Research, Mobile App UX, Design System, Wireframing, Prototyping",
@@ -52,11 +52,16 @@ const projectsData = [
       // "Improved dashboard usability with intuitive navigation and data visualization.",
       "Designed responsive admin dashboards for user management, analytics and content moderation.",
       "Created user flows, wireframes, high-fidelity UI and reusable components.",
-      "Enhanced dashboard usability through intuitive navigation and data visualisation."
+      // "Enhanced dashboard usability through intuitive navigation and data visualisation."
     ],
-    techStack: "Web UX/UI, Dashboard Design, Information Architecture, Data Visualization, Figma",
+    techStack: "Web UX/UI, Dashboard Design, IA, Data Visualization, Figma",
     imageUrl: "/banners/cayya_admin.png",
-    actionButtons: [],
+    actionButtons: [
+      {
+        title: "Explore Case Study",
+        disabled: true,
+      },
+    ],
   },
   {
     title: "The Cloudcard",
@@ -66,7 +71,7 @@ const projectsData = [
     description: [
       "Designed end-to-end cloud storage experiences for file management, sharing and collaboration.",
       "Created user flows, wireframes, high-fidelity UI, prototypes and responsive interfaces.",
-      "Built a scalable design system with reusable components for a consistent, intuitive experience.",
+      // "Built a scalable design system with reusable components for a consistent, intuitive experience.",
     ],
     techStack: "UI/UX Design, Cloud Platform UX, Design System, Responsive UI, Figma",
     imageUrl: "/banners/the_cloudcard.png",
@@ -80,14 +85,14 @@ const projectsData = [
   {
     title: "Kitty Chitty",
     subtitle: "Digital Chit Fund Fintech Platform (Web & Mobile)",
-    tag: "Fintech Platform",
+    tag: "Live",
     path: "kitty-chitty",
     description: [
       "Designed end-to-end web and mobile experiences for Members, Admins, Guarantors and Borrowers.",
       "Collaborated with clients to provide UX recommendations, simplify workflows and enhance usability.",
-      "Created user flows for KYC, Auctions, Installments, Membership Transfer, Wallet and Nominee Claims, with reusable components and responsive admin dashboards.",
+      // "Created user flows for KYC, Auctions, Installments, Membership Transfer, Wallet and Nominee Claims, with reusable components and responsive admin dashboards.",
     ],
-    techStack: "Fintech UI/UX, User Flow Mapping, Complex Workflows, Web & Mobile Design, Reusable Components",
+    techStack: "Fintech, User Flow Mapping, Complex Workflows, Web & Mobile Design, Components",
     imageUrl: "/banners/kitty_chitty.png",
     actionButtons: [
       {
@@ -104,9 +109,9 @@ const projectsData = [
     description: [
       "Designed end-to-end e-commerce experiences for product discovery, cart, checkout and order tracking.",
       "Created user flows, wireframes, high-fidelity UI and responsive interfaces to enhance usability.",
-      "Built a scalable design system with reusable components for a consistent experience.",
+      // "Built a scalable design system with reusable components for a consistent experience.",
     ],
-    techStack: "E-Commerce UX, Checkout Flows, Mobile & Web UI, Usability Optimization, Design System",
+    techStack: "E-Commerce UX, Checkout Flows, Mobile & Web UI, Design System",
     imageUrl: "/banners/alcomap.png",
     actionButtons: [
       {

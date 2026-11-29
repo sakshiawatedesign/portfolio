@@ -101,7 +101,22 @@ export default function ProjectDetail({ params }) {
           {project.actionButtons && project.actionButtons.length > 0 && (
             <div className="border-t border-gray-100 pt-6 flex flex-wrap gap-4">
               {project.actionButtons.map((button, idx) => {
-                if (!button.link) return null;
+                const isDisabled = Boolean(button.disabled) || !button.link;
+                if (isDisabled) {
+                  return (
+                    <button
+                      key={idx}
+                      type="button"
+                      disabled
+                      aria-disabled="true"
+                      title="Case study unavailable"
+                      className="inline-flex items-center gap-2 px-6 py-3 font-bold rounded-xl text-sm bg-gray-100 text-gray-400 border border-gray-200 cursor-not-allowed opacity-70 select-none"
+                    >
+                      <span>{button.title}</span>
+                      <ArrowUpRight className="w-4 h-4 opacity-60" />
+                    </button>
+                  );
+                }
                 return (
                   <a
                     key={idx}
