@@ -112,6 +112,7 @@ export default function Home() {
                   fill
                   priority
                   className="rounded-full object-cover p-1"
+                  style={{ objectPosition: 'center calc(50% + 16px)' }}
                   sizes="(max-width: 768px) 100vw, 35vw"
                 />
               </div>
